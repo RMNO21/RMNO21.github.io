@@ -201,7 +201,7 @@ if (jsonLdMatch) {
       check('sameAs contains GitHub RMNO21', sameAs.includes('https://github.com/RMNO21'));
       check('sameAs contains Telegram RMNT21', sameAs.includes('https://t.me/RMNT21'));
       check('sameAs contains YouTube RMNT21', sameAs.includes('https://www.youtube.com/@RMNT21'));
-      check('sameAs contains Virgool @ramantondro', sameAs.includes('https://virgool.io/@ramantondro'));
+      check('sameAs contains Virgool @ramantondro', sameAs.includes('https://virgool.ir/@ramantondro'));
 
       check('alumniOf specifies Shiraz University', person.alumniOf && (person.alumniOf.name === 'Shiraz University'));
       check('alumniOf has Wikidata link to Shiraz University (Q1417030)', person.alumniOf && (person.alumniOf.sameAs === 'https://www.wikidata.org/wiki/Q1417030'));

@@ -132,7 +132,7 @@ const enHead = `<!DOCTYPE html>
         "https://orcid.org/0009-0008-3052-1874",
         "https://www.wikidata.org/wiki/Q141601053",
         "https://t.me/RMNT21",
-        "https://virgool.io/@ramantondro",
+        "https://virgool.ir/@ramantondro",
         "https://www.youtube.com/@RMNT21"
       ],
       "knowsAbout": [
@@ -305,7 +305,7 @@ const faHead = `<!DOCTYPE html>
         "https://orcid.org/0009-0008-3052-1874",
         "https://www.wikidata.org/wiki/Q141601053",
         "https://t.me/RMNT21",
-        "https://virgool.io/@ramantondro",
+        "https://virgool.ir/@ramantondro",
         "https://www.youtube.com/@RMNT21"
       ]
     }
