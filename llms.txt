@@ -2,6 +2,19 @@
 
 > Computer Engineering student, embedded systems developer, and open-source software creator based in Iran.
 
+## Key Pages & Dossier
+- [Raman Tondro — Official Portfolio](https://rmno21.github.io/): Main engineering portfolio, technical profile, and interactive terminal.
+- [Official Resume & Certifications](https://rmno21.github.io/resume.html): Full academic background (Shiraz University), work experience, and technical certifications.
+- [Persian Portfolio (فارسی)](https://rmno21.github.io/fa/): Persian-language version of the portfolio and technical dossier.
+- [Sepotify Project](https://rmno21.github.io/projects/sepotify.html): Native zero-delay Android FLAC audio streaming and playback engine.
+- [RuView Project](https://rmno21.github.io/projects/ruview.html): Contactless spatial intelligence and vital-sign sensing via Wi-Fi CSI signals.
+- [ESP32-Deauth Project](https://rmno21.github.io/projects/esp32-deauth.html): Standalone ESP32 firmware for 802.11 management frame inspection.
+- [RMN_Player Project](https://rmno21.github.io/projects/rmn-player.html): Custom OLED-tuned media player with 2D ambilight glow.
+- [DimOLED Project](https://rmno21.github.io/projects/dimoled.html): Windows OLED burn-in prevention utility.
+- [Drawsiness-detection Project](https://rmno21.github.io/projects/drawsiness-detection.html): Real-time driver fatigue monitoring via 68-point facial landmarks.
+- [AI Virtual Mouse Project](https://rmno21.github.io/projects/ai-virtual-mouse.html): Hand-gesture cursor control using MediaPipe and OpenCV.
+- [SESS Shirazu Autologin](https://rmno21.github.io/projects/sess-shirazu-autologin.html): Manifest V3 Chrome extension for Shiraz University portal authentication.
+
 ## Identity & Authorities
 - Name: Raman Tondro
 - Persian Name: رامان تندرو

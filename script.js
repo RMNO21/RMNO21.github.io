@@ -42,9 +42,10 @@
       "contact.headline": "Direct Channels",
       footerCopy: "&copy; 2026 Raman Tondro &middot; Systems Architecture &middot; Hosted on GitHub Pages",
       bioParagraphs: [
-        "<strong>Profile:</strong> Systems & Embedded Software Developer &middot; Computer Engineering & Hardware Technology.",
-        "<strong>Technical Scope:</strong> Bare-metal C/C++ firmware on <strong>ESP32</strong>, 802.11 raw packet inspection, low-latency audio engines (<strong>Kotlin</strong>), and real-time edge computer vision.",
-        "<strong>Engineering Directive:</strong> Direct hardware control, minimal abstraction overhead, deterministic execution."
+        "<strong>Raman Tondro</strong> (Persian: رامان تندرو, handle <strong>RMNO21</strong>) is an Iranian Computer Engineering researcher at <strong>Shiraz University</strong> and a Systems &amp; Embedded Software Developer at <strong>Peyman Sakht Co.</strong>",
+        "His engineering work bridges low-level hardware architecture and high-performance client applications, focusing on bare-metal <strong>C/C++</strong> and <strong>Rust</strong> firmware for <strong>ESP32</strong> microcontrollers, 802.11 wireless frame inspection, native <strong>Android (Kotlin)</strong> audio pipelines, and real-time edge computer vision.",
+        "Notable open-source implementations include <a href=\"projects/sepotify.html\">Sepotify</a> (a zero-delay Android FLAC audio engine), <a href=\"projects/ruview.html\">RuView</a> (contactless Wi-Fi CSI vital-sign and spatial sensing in Rust), <a href=\"projects/esp32-deauth.html\">ESP32-Deauth</a> (standalone 802.11 management frame inspection firmware), <a href=\"projects/rmn-player.html\">RMN_Player</a> (OLED-tuned MPV media architecture), and <a href=\"projects/drawsiness-detection.html\">Drawsiness-detection</a> (68-point facial landmark fatigue monitoring).",
+        "Every project follows a deterministic engineering philosophy: direct hardware control, minimal abstraction overhead, and verifiable performance. Full credentials, academic background, and certifications are documented in the <a href=\"resume.html\">Official Resume</a>, and verified external identities are linked via <a href=\"https://github.com/RMNO21\" target=\"_blank\" rel=\"noopener\">GitHub</a>, <a href=\"https://orcid.org/0009-0008-3052-1874\" target=\"_blank\" rel=\"noopener\">ORCID</a>, and <a href=\"https://www.wikidata.org/wiki/Q141601053\" target=\"_blank\" rel=\"noopener\">Wikidata (Q141601053)</a>."
       ]
     },
     fa: {
