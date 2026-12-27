@@ -86,3 +86,7 @@ Raman Tondro refers to an individual Iranian computer engineer and open-source s
 - AEAD-TransportGuard — DOI: https://doi.org/10.5281/zenodo.25127367 — https://github.com/RMNO21/aead-transport-guard
 - Argon2id-AuthBench — DOI: https://doi.org/10.5281/zenodo.25127363 — https://github.com/RMNO21/argon2id-auth-bench
 - Additional public security research repositories: net-spoof-defense, dns-cookie-race-shield, mesh-iot-cryptoguard, quic-retry-amplification-shield.
+- Drawsiness-detection: https://doi.org/10.5281/zenodo.25700011 (https://github.com/RMNO21/Drawsiness-detection)
+- RMN_Player: https://doi.org/10.5281/zenodo.25700013 (https://github.com/RMNO21/RMN_Player)
+- DimOLED: https://doi.org/10.5281/zenodo.25700017 (https://github.com/RMNO21/DimOLED)
+- GAS-Relay-Kit: https://doi.org/10.5281/zenodo.25700020 (https://github.com/RMNO21/GAS-Relay-Kit)
