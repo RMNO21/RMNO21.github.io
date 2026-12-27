@@ -204,7 +204,7 @@ if (jsonLdMatch) {
       check('sameAs contains Virgool @ramantondro', sameAs.includes('https://virgool.ir/@ramantondro'));
 
       check('alumniOf specifies Shiraz University', person.alumniOf && (person.alumniOf.name === 'Shiraz University'));
-      check('alumniOf has Wikidata link to Shiraz University (Q1417030)', person.alumniOf && (person.alumniOf.sameAs === 'https://www.wikidata.org/wiki/Q1417030'));
+      check('alumniOf has Wikidata link to Shiraz University (Q2001798)', person.alumniOf && (person.alumniOf.sameAs === 'https://www.wikidata.org/wiki/Q2001798'));
       check('worksFor specifies Peyman Sakht Co.', !!person.worksFor && person.worksFor.name.includes('Peyman Sakht'));
       check('knowsAbout array has at least 5 technical domains', Array.isArray(person.knowsAbout) && person.knowsAbout.length >= 5);
       check('image property has high-resolution portrait URLs', Array.isArray(person.image) && person.image.length >= 2);

@@ -113,7 +113,7 @@ const alumniOfSnippet = `        "alumniOf": {
           "name": "Shiraz University",
           "alternateName": "دانشگاه شیراز",
           "url": "https://shirazu.ac.ir",
-          "sameAs": "https://www.wikidata.org/wiki/Q1417030"
+          "sameAs": "https://www.wikidata.org/wiki/Q2001798"
         },
         "worksFor": {
           "@type": "Organization",

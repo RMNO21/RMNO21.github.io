@@ -120,7 +120,7 @@ const enHead = `<!DOCTYPE html>
         "@type": "CollegeOrUniversity",
         "name": "Shiraz University",
         "alternateName": "دانشگاه شیراز",
-        "sameAs": "https://www.wikidata.org/wiki/Q1417030"
+        "sameAs": "https://www.wikidata.org/wiki/Q2001798"
       },
       "worksFor": {
         "@type": "Organization",
@@ -293,7 +293,7 @@ const faHead = `<!DOCTYPE html>
         "@type": "CollegeOrUniversity",
         "name": "Shiraz University",
         "alternateName": "دانشگاه شیراز",
-        "sameAs": "https://www.wikidata.org/wiki/Q1417030"
+        "sameAs": "https://www.wikidata.org/wiki/Q2001798"
       },
       "worksFor": {
         "@type": "Organization",
