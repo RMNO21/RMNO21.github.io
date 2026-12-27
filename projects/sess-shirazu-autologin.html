@@ -30,23 +30,30 @@
 
   <!-- Structured Data: SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "SESS-Shirazu-Autologin",
-    "operatingSystem": "Chrome OS, Windows, macOS, Linux (Chromium)",
-    "applicationCategory": "UtilitiesApplication",
-    "description": "Chrome Manifest V3 browser extension automating authentication on the Shiraz University educational portal using AES-GCM-256 encryption.",
-    "url": "https://rmno21.github.io/projects/sess-shirazu-autologin.html",
-    "downloadUrl": "https://github.com/RMNO21/sess-shirazu-autologin",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "JavaScript"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "SESS-Shirazu-Autologin",
+  "operatingSystem": "Chrome OS, Windows, macOS, Linux (Chromium)",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Chrome Manifest V3 browser extension automating authentication on the Shiraz University educational portal using AES-GCM-256 encryption.",
+  "url": "https://rmno21.github.io/projects/sess-shirazu-autologin.html",
+  "downloadUrl": "https://github.com/RMNO21/sess-shirazu-autologin",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "JavaScript",
+  "codeRepository": "https://github.com/RMNO21/sess-shirazu-autologin",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->
@@ -84,6 +91,8 @@
     </header>
 
     
+        <main class="container">
+<article class="project-article">
         <!-- Visual Media Exhibit -->
         <figure class="media-container">
           <img src="../assets/images/projects/sess-autologin-crypto-mv3.png" alt="SESS-Shirazu-Autologin Manifest V3 Cryptographic Architecture by Raman Tondro" title="SESS-Shirazu-Autologin Manifest V3 Cryptographic Architecture by Raman Tondro" class="media-image" loading="lazy">
@@ -91,8 +100,7 @@
             Cryptographic Extension Pipeline: Client-side AES-GCM-256 Web Crypto API encryption, zero network leakage, and sub-35ms document_start injection.
           </figcaption>
         </figure>
-<main class="container">
-<article class="project-article">
+
         <header class="project-hero">
           <div class="project-category-badge">Browser Security &middot; Web Crypto API &middot; Manifest V3</div>
           <h1 class="project-title">SESS-Shirazu-Autologin: Cryptographically Secured Portal Automator</h1>

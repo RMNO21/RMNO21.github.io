@@ -15,7 +15,86 @@ Disallow: /assets/certificates/
 Disallow: /assets/images/certificates/
 Disallow: /docs/
 
+# Explicit AI Search & Answer Engine Crawler Directives (Allow public portfolio/projects)
+User-agent: GPTBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: CCBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /certificates/
+Disallow: /assets/certificates/
+Disallow: /assets/images/certificates/
+Disallow: /docs/
+
 Sitemap: https://rmno21.github.io/sitemap.xml
 Sitemap: https://rmno21.github.io/sitemap.txt
 # AI Agents & LLM Manifest
 # Standards compliant llms.txt: https://rmno21.github.io/llms.txt
+# Extended manifest: https://rmno21.github.io/llms-full.txt

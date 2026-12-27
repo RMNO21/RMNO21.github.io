@@ -30,22 +30,28 @@
 
   <!-- Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "RuView",
-    "operatingSystem": "Linux, Embedded",
-    "applicationCategory": "SignalProcessingApplication",
-    "description": "Spatial intelligence and vital sign monitoring using commodity Wi-Fi CSI signals without cameras.",
-    "url": "https://rmno21.github.io/projects/ruview.html",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Rust"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "RuView",
+  "operatingSystem": "Linux, Embedded",
+  "applicationCategory": "SignalProcessingApplication",
+  "description": "Spatial intelligence and vital sign monitoring using commodity Wi-Fi CSI signals without cameras.",
+  "url": "https://rmno21.github.io/projects/ruview.html",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Rust",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,6 +87,8 @@
     </header>
 
     
+        <main class="container">
+<article class="project-article">
         <!-- Visual Media Exhibit -->
         <figure class="media-container">
           <img src="../assets/images/projects/ruview-sensing-dashboard.png" alt="RuView Wi-Fi CSI Spatial RF Sensing Telemetry by Raman Tondro" title="RuView Wi-Fi CSI Spatial RF Sensing Telemetry by Raman Tondro" class="media-image" loading="lazy">
@@ -88,8 +96,7 @@
             Spatial Telemetry Dashboard: Non-invasive human presence & motion tracking via commodity 802.11 Wi-Fi CSI RF channel state analysis in Rust.
           </figcaption>
         </figure>
-<main class="container">
-<article class="project-article">
+
         <header class="project-hero">
           <div class="project-category-badge">RF Signal Processing &middot; Rust Systems</div>
           <h1 class="project-title">RuView: Contactless Wi-Fi CSI Spatial Intelligence</h1>

@@ -1,0 +1,88 @@
+# Raman Tondro (رامان تندرو) — Full Technical & Entity Dossier
+
+> Canonical Entity Home: https://rmno21.github.io/
+> Persian Entity Home: https://rmno21.github.io/fa/
+> Last Updated: 2026-12-28
+
+## Short Summary (Entity Definition)
+Raman Tondro (Persian: رامان تندرو, GitHub handle: @RMNO21) is an Iranian Computer Engineering researcher at Shiraz University and a systems and embedded software developer at Peyman Sakht Co. He builds bare-metal C/C++ and Rust firmware for ESP32 microcontrollers, high-performance Kotlin Android audio engines, real-time Python computer vision systems, OLED display utilities, and open-source network security frameworks.
+
+## Disambiguation
+Raman Tondro refers to an individual Iranian computer engineer and open-source software creator (Wikidata Q141601053, ORCID 0009-0008-3052-1874). This entity is unrelated to Raman spectroscopy, Raman scattering, or unrelated gaming creators.
+
+## Verified External Identifiers
+- GitHub: https://github.com/RMNO21
+- Wikidata: https://www.wikidata.org/wiki/Q141601053
+- ORCID: https://orcid.org/0009-0008-3052-1874
+- Google Scholar: https://scholar.google.com/citations?user=Imj4YjEAAAAJ
+- OpenAlex: https://openalex.org/A5168784691
+- YouTube: https://www.youtube.com/@RMNT21 (Channel ID: UCafMqNyqHCfqwuLjQ_1GwFA)
+- Virgool (Persian articles): https://virgool.ir/@ramantondro
+- Telegram: https://t.me/RMNT21
+- Email: tondroraman83@gmail.com
+
+## Core Engineering Domains
+- Embedded Systems & Microcontroller Firmware: ESP32, FreeRTOS, bare-metal C/C++, 802.11 frame inspection
+- Systems & Desktop Engineering: Rust, Tauri, Linux eBPF, MPV/GLSL shaders, OLED burn-in mitigation
+- Computer Vision & Edge AI: Python, OpenCV, MediaPipe, dlib, EAR/MAR/PERCLOS fatigue monitoring, 3D Head Pose
+- Native Mobile Engineering: Android SDK, Kotlin, low-latency FLAC audio playback pipelines
+- Network & Cryptographic Security: RFC 9106 Argon2id tuning, AEAD datagram replay defense, QUIC retry shields, DNS cookie defense
+
+## Flagship Open-Source Projects
+
+### 1. Drawsiness-detection
+- Repository: https://github.com/RMNO21/Drawsiness-detection
+- Dossier: https://rmno21.github.io/projects/drawsiness-detection.html
+- Language: Python (MIT License)
+- Summary: Real-time multi-modal driver fatigue monitoring system combining Eye Aspect Ratio (EAR), Mouth Aspect Ratio (MAR), PERCLOS, 3D head pose estimation, and low-light CLAHE enhancement with a PySide6 desktop dashboard and headless CLI.
+
+### 2. RMN_Player
+- Repository: https://github.com/RMNO21/RMN_Player
+- Dossier: https://rmno21.github.io/projects/rmn-player.html
+- Language: Lua, GLSL, PowerShell (GPL-3.0 License)
+- Summary: High-performance custom MPV-based media player for Windows with OLED-tuned rendering, 10-bit libplacebo debanding, real-time dynamic 2D ambilight glow, and smart episodic tracking.
+
+### 3. DimOLED
+- Repository: https://github.com/RMNO21/DimOLED
+- Dossier: https://rmno21.github.io/projects/dimoled.html
+- Language: Python, PowerShell, Win32
+- Summary: Zero-flicker Windows background utility protecting OLED screens from burn-in by smoothly auto-dimming physical brightness during idle states.
+
+### 4. GAS-Relay-Kit
+- Repository: https://github.com/RMNO21/GAS-Relay-Kit
+- Dossier: https://rmno21.github.io/projects/gas-relay-kit.html
+- Language: Python (MIT License)
+- Summary: Offline-ready Google Apps Script relay toolkit featuring a local dashboard, consumption profiles, personalized script generator, and cross-platform Windows/Linux launchers.
+
+### 5. Sepotify
+- Repository: https://github.com/RMNO21/Sepotify
+- Dossier: https://rmno21.github.io/projects/sepotify.html
+- Language: Kotlin (Android SDK)
+- Summary: Native zero-delay Android music streaming and offline playback engine supporting lossless FLAC decoding.
+
+### 6. RuView
+- Repository: https://github.com/RMNO21/RuView
+- Dossier: https://rmno21.github.io/projects/ruview.html
+- Language: Rust
+- Summary: Contactless spatial intelligence and vital-sign monitoring via commodity Wi-Fi Channel State Information (CSI) signals.
+
+### 7. ESP32-Deauth
+- Repository: https://github.com/RMNO21/ESP32-Deauth
+- Dossier: https://rmno21.github.io/projects/esp32-deauth.html
+- Language: C++ (ESP32)
+- Summary: Standalone embedded firmware for ESP32 microcontrollers performing 802.11 management frame inspection and wireless security auditing.
+
+### 8. mdview
+- Repository: https://github.com/RMNO21/mdview
+- Language: Python
+- Summary: Fast single-pane native Markdown viewer for Linux with KaTeX LaTeX rendering, Mermaid diagrams, and Pygments syntax highlighting.
+
+### 9. bloom-alternative-by-RMNO21
+- Repository: https://github.com/RMNO21/bloom-alternative-by-RMNO21
+- Language: TypeScript, Rust, Tauri
+- Summary: Enhanced Windows desktop companion with Dynamic Island, native Windows toast replacement, and Zero Shadow mode.
+
+## Archived Security Research Software (Zenodo DOIs)
+- AEAD-TransportGuard — DOI: https://doi.org/10.5281/zenodo.25127367 — https://github.com/RMNO21/aead-transport-guard
+- Argon2id-AuthBench — DOI: https://doi.org/10.5281/zenodo.25127363 — https://github.com/RMNO21/argon2id-auth-bench
+- Additional public security research repositories: net-spoof-defense, dns-cookie-race-shield, mesh-iot-cryptoguard, quic-retry-amplification-shield.

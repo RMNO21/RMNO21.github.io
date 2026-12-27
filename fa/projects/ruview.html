@@ -30,22 +30,28 @@
 
   <!-- Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "RuView",
-    "operatingSystem": "Linux, Embedded",
-    "applicationCategory": "SignalProcessingApplication",
-    "description": "Spatial intelligence and vital sign monitoring using commodity Wi-Fi CSI signals without cameras.",
-    "url": "https://rmno21.github.io/projects/ruview.html",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Rust"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "RuView",
+  "operatingSystem": "Linux, Embedded",
+  "applicationCategory": "SignalProcessingApplication",
+  "description": "Spatial intelligence and vital sign monitoring using commodity Wi-Fi CSI signals without cameras.",
+  "url": "https://rmno21.github.io/projects/ruview.html",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Rust",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">

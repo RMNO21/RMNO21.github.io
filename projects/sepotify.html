@@ -30,23 +30,30 @@
 
   <!-- Structured Data: SoftwareApplication & SoftwareSourceCode -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Sepotify",
-    "operatingSystem": "Android",
-    "applicationCategory": "MultimediaApplication",
-    "description": "High-fidelity, zero-delay music streaming and offline playback engine for Android with FLAC decoding.",
-    "url": "https://rmno21.github.io/projects/sepotify.html",
-    "downloadUrl": "https://github.com/RMNO21/Sepotify/releases",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Kotlin"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "Sepotify",
+  "operatingSystem": "Android",
+  "applicationCategory": "MultimediaApplication",
+  "description": "High-fidelity, zero-delay music streaming and offline playback engine for Android with FLAC decoding.",
+  "url": "https://rmno21.github.io/projects/sepotify.html",
+  "downloadUrl": "https://github.com/RMNO21/Sepotify/releases",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Kotlin",
+  "codeRepository": "https://github.com/RMNO21/Sepotify/releases",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->
@@ -84,6 +91,8 @@
     </header>
 
     
+        <main class="container">
+<article class="project-article">
         <!-- Visual Media Exhibit -->
         <figure class="media-container">
           <img src="../assets/images/projects/sepotify-player-interface.png" alt="Sepotify Native Android Audio Engine UI by Raman Tondro" title="Sepotify Native Android Audio Engine UI by Raman Tondro" class="media-image" loading="lazy">
@@ -91,8 +100,7 @@
             Production Interface: Native Android lossless audio engine featuring low-latency FLAC pipeline, foreground service isolation, and gapless buffer management.
           </figcaption>
         </figure>
-<main class="container">
-<article class="project-article">
+
         <header class="project-hero">
           <div class="project-category-badge">Mobile Engineering &middot; Systems Audio</div>
           <h1 class="project-title">Sepotify: Zero-Delay Lossless Audio Engine for Android</h1>

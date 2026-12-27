@@ -30,23 +30,30 @@
 
   <!-- Structured Data: SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Driver Drowsiness Detection System",
-    "operatingSystem": "Linux, Windows, Embedded Edge Linux",
-    "applicationCategory": "SafetyApplication",
-    "description": "Real-time edge computer vision pipeline detecting operator fatigue, microsleeps, and yawning via MediaPipe facial landmark geometry.",
-    "url": "https://rmno21.github.io/projects/drawsiness-detection.html",
-    "downloadUrl": "https://github.com/RMNO21/drawsiness-detection",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Python"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "Driver Drowsiness Detection System",
+  "operatingSystem": "Linux, Windows, Embedded Edge Linux",
+  "applicationCategory": "SafetyApplication",
+  "description": "Real-time edge computer vision pipeline detecting operator fatigue, microsleeps, and yawning via MediaPipe facial landmark geometry.",
+  "url": "https://rmno21.github.io/projects/drawsiness-detection.html",
+  "downloadUrl": "https://github.com/RMNO21/drawsiness-detection",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Python",
+  "codeRepository": "https://github.com/RMNO21/drawsiness-detection",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->

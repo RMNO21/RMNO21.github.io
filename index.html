@@ -39,144 +39,274 @@
 
   <!-- Structured Data: Google Knowledge Graph Entity (Person + ProfilePage) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://rmno21.github.io/#person",
-        "name": "Raman Tondro",
-        "alternateName": ["رامان تندرو", "RMNO21"],
-        "url": "https://rmno21.github.io/",
-        "mainEntityOfPage": "https://rmno21.github.io/",
-        "image": [
-          "https://rmno21.github.io/assets/images/raman-tondro-square.jpg",
-          "https://rmno21.github.io/assets/images/raman-tondro.jpg",
-          "https://avatars.githubusercontent.com/u/158779818?v=4"
-        ],
-        "jobTitle": "Computer Engineer & Embedded Systems Developer",
-        "disambiguatingDescription": "Raman Tondro (RMNO21) is an Iranian systems developer and computer engineering researcher at Shiraz University, distinct from Raman spectroscopy.",
-        "description": "Raman Tondro (RMNO21) is a Computer Engineering student specializing in embedded firmware (ESP32), C/C++, computer vision, and client systems architecture.",
-                "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Shiraz University",
-          "alternateName": "دانشگاه شیراز",
-          "url": "https://shirazu.ac.ir",
-          "sameAs": "https://www.wikidata.org/wiki/Q1417030"
-        },
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Peyman Sakht Co.",
-          "alternateName": "شرکت پیمان ساخت"
-        },
-        "hasOccupation": {
-          "@type": "Occupation",
-          "name": "Software Engineer & Embedded Systems Developer",
-          "occupationalCategory": "15-1252.00"
-        },
-        "nationality": {
-          "@type": "Country",
-          "name": "Iran"
-        },
-        "email": "mailto:tondroraman83@gmail.com",
-        "sameAs": [
-          "https://github.com/RMNO21",
-          "https://orcid.org/0009-0008-3052-1874",
-          "https://scholar.google.com/citations?user=Imj4YjEAAAAJ",
-          "https://www.wikidata.org/wiki/Q141601053",
-          "https://t.me/RMNT21",
-          "https://virgool.ir/@ramantondro",
-          "https://www.youtube.com/@RMNT21"
-        ],
-        "knowsLanguage": ["en", "fa"],
-        "birthPlace": {
-          "@type": "Country",
-          "name": "Iran"
-        },
-        "identifier": [
-          {
-            "@type": "PropertyValue",
-            "propertyID": "ORCID",
-            "value": "https://orcid.org/0009-0008-3052-1874"
-          },
-          {
-            "@type": "PropertyValue",
-            "propertyID": "Wikidata",
-            "value": "https://www.wikidata.org/wiki/Q141601053"
-          }
-        ],
-        "knowsAbout": [
-          "Computer Engineering",
-          "Embedded Systems",
-          "Microcontroller Firmware",
-          "ESP32 Microcontrollers",
-          "C++",
-          "C",
-          "Rust",
-          "Computer Vision",
-          "Android Development",
-          "Kotlin",
-          "Python",
-          "Linux Systems Architecture"
-        ],
-        "creator": [
-          {
-            "@type": "SoftwareSourceCode",
-            "name": "Sepotify",
-            "description": "High-fidelity zero-delay Android music streaming & playback engine with FLAC decoding.",
-            "codeRepository": "https://github.com/RMNO21/Sepotify",
-            "programmingLanguage": "Kotlin"
-          },
-          {
-            "@type": "SoftwareSourceCode",
-            "name": "RuView",
-            "description": "Spatial intelligence & contactless sensing via commodity Wi-Fi CSI signals.",
-            "codeRepository": "https://github.com/RMNO21/RuView",
-            "programmingLanguage": "Rust"
-          },
-          {
-            "@type": "SoftwareSourceCode",
-            "name": "ESP32-Deauth",
-            "description": "Embedded standalone firmware for ESP32 microcontrollers performing 802.11 management frame inspection.",
-            "codeRepository": "https://github.com/RMNO21/ESP32-Deauth",
-            "programmingLanguage": "C++"
-          },
-          {
-            "@type": "SoftwareSourceCode",
-            "name": "RMN_Player",
-            "description": "High-performance custom media player for Windows with OLED-tuned rendering and dynamic ambilight glow.",
-            "codeRepository": "https://github.com/RMNO21/RMN_Player",
-            "programmingLanguage": "Lua"
-          },
-          {
-            "@type": "SoftwareSourceCode",
-            "name": "Drawsiness-detection",
-            "description": "Real-time driver fatigue monitor tracking ocular blink duration and facial 68-point landmarks.",
-            "codeRepository": "https://github.com/RMNO21/Drawsiness-detection",
-            "programmingLanguage": "Python"
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://rmno21.github.io/#person",
+      "name": "Raman Tondro",
+      "alternateName": [
+        "رامان تندرو",
+        "RMNO21",
+        "RMNT21"
+      ],
+      "url": "https://rmno21.github.io/",
+      "mainEntityOfPage": "https://rmno21.github.io/",
+      "image": [
+        "https://rmno21.github.io/assets/images/raman-tondro-square.jpg",
+        "https://rmno21.github.io/assets/images/raman-tondro.jpg",
+        "https://avatars.githubusercontent.com/u/158779818?v=4"
+      ],
+      "jobTitle": "Computer Engineer & Embedded Systems Developer",
+      "disambiguatingDescription": "Raman Tondro (RMNO21, رامان تندرو) is an Iranian systems developer and computer engineering researcher at Shiraz University, distinct from Raman spectroscopy.",
+      "description": "Raman Tondro (RMNO21) is an Iranian Computer Engineering researcher at Shiraz University and a systems and embedded software developer specializing in ESP32 firmware, C/C++, Rust, computer vision, and client systems architecture.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Shiraz University",
+        "alternateName": "دانشگاه شیراز",
+        "url": "https://shirazu.ac.ir",
+        "sameAs": "https://www.wikidata.org/wiki/Q1417030"
       },
-      {
-        "@type": "ProfilePage",
-        "@id": "https://rmno21.github.io/#webpage",
-        "url": "https://rmno21.github.io/",
-        "name": "Raman Tondro (رامان تندرو) - Official Portfolio & Systems Archive",
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://rmno21.github.io/#website",
-          "url": "https://rmno21.github.io/",
-          "name": "Raman Tondro",
-          "publisher": {
-            "@id": "https://rmno21.github.io/#person"
-          }
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Peyman Sakht Co.",
+        "alternateName": "شرکت پیمان ساخت"
+      },
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Software Engineer & Embedded Systems Developer",
+        "occupationalCategory": "15-1252.00"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Iran",
+        "sameAs": "https://www.wikidata.org/wiki/Q794"
+      },
+      "birthPlace": {
+        "@type": "Country",
+        "name": "Iran",
+        "sameAs": "https://www.wikidata.org/wiki/Q794"
+      },
+      "email": "mailto:tondroraman83@gmail.com",
+      "sameAs": [
+        "https://github.com/RMNO21",
+        "https://orcid.org/0009-0008-3052-1874",
+        "https://scholar.google.com/citations?user=Imj4YjEAAAAJ",
+        "https://openalex.org/A5168784691",
+        "https://www.wikidata.org/wiki/Q141601053",
+        "https://t.me/RMNT21",
+        "https://virgool.ir/@ramantondro",
+        "https://www.youtube.com/@RMNT21",
+        "https://www.youtube.com/channel/UCafMqNyqHCfqwuLjQ_1GwFA"
+      ],
+      "knowsLanguage": [
+        "en",
+        "fa"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "https://orcid.org/0009-0008-3052-1874"
         },
-        "mainEntity": {
-          "@id": "https://rmno21.github.io/#person"
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Wikidata",
+          "value": "https://www.wikidata.org/wiki/Q141601053"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google Scholar",
+          "value": "https://scholar.google.com/citations?user=Imj4YjEAAAAJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "OpenAlex",
+          "value": "https://openalex.org/A5168784691"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "GitHub",
+          "value": "https://github.com/RMNO21"
         }
+      ],
+      "knowsAbout": [
+        {
+          "@type": "Thing",
+          "name": "Computer Engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q428691"
+        },
+        {
+          "@type": "Thing",
+          "name": "Embedded Systems",
+          "sameAs": "https://www.wikidata.org/wiki/Q193040"
+        },
+        {
+          "@type": "Thing",
+          "name": "ESP32",
+          "sameAs": "https://www.wikidata.org/wiki/Q28455346"
+        },
+        {
+          "@type": "Thing",
+          "name": "C++",
+          "sameAs": "https://www.wikidata.org/wiki/Q2407"
+        },
+        {
+          "@type": "Thing",
+          "name": "Rust",
+          "sameAs": "https://www.wikidata.org/wiki/Q575650"
+        },
+        {
+          "@type": "Thing",
+          "name": "Computer Vision",
+          "sameAs": "https://www.wikidata.org/wiki/Q844240"
+        },
+        {
+          "@type": "Thing",
+          "name": "Android",
+          "sameAs": "https://www.wikidata.org/wiki/Q94"
+        },
+        {
+          "@type": "Thing",
+          "name": "Kotlin",
+          "sameAs": "https://www.wikidata.org/wiki/Q2813596"
+        },
+        {
+          "@type": "Thing",
+          "name": "Python",
+          "sameAs": "https://www.wikidata.org/wiki/Q28865"
+        },
+        {
+          "@type": "Thing",
+          "name": "Linux",
+          "sameAs": "https://www.wikidata.org/wiki/Q388"
+        },
+        {
+          "@type": "Thing",
+          "name": "eBPF",
+          "sameAs": "https://www.wikidata.org/wiki/Q110996401"
+        }
+      ],
+      "creator": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Sepotify",
+          "url": "https://rmno21.github.io/projects/sepotify.html",
+          "codeRepository": "https://github.com/RMNO21/Sepotify",
+          "programmingLanguage": "Kotlin",
+          "description": "High-fidelity zero-delay Android music streaming and offline FLAC playback engine."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "RuView",
+          "url": "https://rmno21.github.io/projects/ruview.html",
+          "codeRepository": "https://github.com/RMNO21/RuView",
+          "programmingLanguage": "Rust",
+          "description": "Spatial intelligence and contactless sensing via commodity Wi-Fi CSI signals."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "ESP32-Deauth",
+          "url": "https://rmno21.github.io/projects/esp32-deauth.html",
+          "codeRepository": "https://github.com/RMNO21/ESP32-Deauth",
+          "programmingLanguage": "C++",
+          "description": "Standalone embedded firmware for ESP32 microcontrollers performing 802.11 management frame inspection."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "RMN_Player",
+          "url": "https://rmno21.github.io/projects/rmn-player.html",
+          "codeRepository": "https://github.com/RMNO21/RMN_Player",
+          "programmingLanguage": "Lua",
+          "description": "High-performance custom MPV media player for Windows with OLED-tuned rendering and dynamic ambilight glow."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Drawsiness-detection",
+          "url": "https://rmno21.github.io/projects/drawsiness-detection.html",
+          "codeRepository": "https://github.com/RMNO21/Drawsiness-detection",
+          "programmingLanguage": "Python",
+          "description": "Real-time multi-modal driver fatigue monitoring system (EAR, MAR, PERCLOS, 3D Head Pose, Low-Light CLAHE) with PySide6 dashboard and headless CLI."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "DimOLED",
+          "url": "https://rmno21.github.io/projects/dimoled.html",
+          "codeRepository": "https://github.com/RMNO21/DimOLED",
+          "programmingLanguage": "Python",
+          "description": "Zero-flicker Windows background utility protecting OLED screens from burn-in via automatic brightness dimming."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "GAS-Relay-Kit",
+          "url": "https://rmno21.github.io/projects/gas-relay-kit.html",
+          "codeRepository": "https://github.com/RMNO21/GAS-Relay-Kit",
+          "programmingLanguage": "Python",
+          "description": "Offline-ready Google Apps Script relay toolkit with local dashboard, consumption profiles, script generator, and Win/Linux launchers."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "mdview",
+          "codeRepository": "https://github.com/RMNO21/mdview",
+          "programmingLanguage": "Python",
+          "description": "Fast, single-pane native Markdown viewer for Linux with KaTeX LaTeX, Mermaid diagrams, and Pygments syntax highlighting."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "bloom-alternative-by-RMNO21",
+          "codeRepository": "https://github.com/RMNO21/bloom-alternative-by-RMNO21",
+          "programmingLanguage": "TypeScript",
+          "description": "Enhanced desktop companion with Dynamic Island, native Windows toast replacement, and Zero Shadow mode."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "AEAD-TransportGuard",
+          "codeRepository": "https://github.com/RMNO21/aead-transport-guard",
+          "identifier": "https://doi.org/10.5281/zenodo.25127367",
+          "programmingLanguage": "Python",
+          "description": "Stateful replay-window, nonce-misuse, and cipher-downgrade resilience for encrypted datagram transport."
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Argon2id-AuthBench",
+          "codeRepository": "https://github.com/RMNO21/argon2id-auth-bench",
+          "identifier": "https://doi.org/10.5281/zenodo.25127363",
+          "programmingLanguage": "Python",
+          "description": "RFC 9106 memory-hard KDF tuning and concurrent DoS-resilient admission control benchmark."
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rmno21.github.io/#website",
+      "url": "https://rmno21.github.io/",
+      "name": "Raman Tondro",
+      "alternateName": "رامان تندرو",
+      "inLanguage": [
+        "en",
+        "fa"
+      ],
+      "publisher": {
+        "@id": "https://rmno21.github.io/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://rmno21.github.io/#webpage-en",
+      "url": "https://rmno21.github.io/",
+      "name": "Raman Tondro (رامان تندرو) — Official Portfolio & Systems Archive",
+      "inLanguage": "en",
+      "dateModified": "2026-12-28",
+      "isPartOf": {
+        "@id": "https://rmno21.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://rmno21.github.io/#person"
+      }
+    }
+  ]
+}
   </script>
 
   <!-- Typography -->
@@ -384,6 +514,7 @@
 
           <div class="bio-editorial-layout">
             <div class="bio-editorial-text" id="bioEditorial">
+              <h3>Who is Raman Tondro?</h3>
               <p>
                 <strong>Raman Tondro</strong> (Persian: رامان تندرو, handle <strong>RMNO21</strong>) is an Iranian Computer Engineering researcher at <strong>Shiraz University</strong> and a Systems &amp; Embedded Software Developer at <strong>Peyman Sakht Co.</strong>
               </p>
@@ -429,6 +560,14 @@
               <div class="sidebar-info-row">
                 <span class="sidebar-info-label">Wikidata</span>
                 <span class="sidebar-info-val" dir="ltr"><a href="https://www.wikidata.org/wiki/Q141601053" target="_blank" rel="noopener">Q141601053</a></span>
+              </div>
+              <div class="sidebar-info-row">
+                <span class="sidebar-info-label">Google Scholar</span>
+                <span class="sidebar-info-val" dir="ltr"><a href="https://scholar.google.com/citations?user=Imj4YjEAAAAJ" target="_blank" rel="noopener">Imj4YjEAAAAJ</a></span>
+              </div>
+              <div class="sidebar-info-row">
+                <span class="sidebar-info-label">OpenAlex</span>
+                <span class="sidebar-info-val" dir="ltr"><a href="https://openalex.org/A5168784691" target="_blank" rel="noopener">A5168784691</a></span>
               </div>
               <div style="margin-top: 0.35rem;">
                 <a href="resume.html" class="btn-tech btn-tech-primary" style="width: 100%; justify-content: center;">

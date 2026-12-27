@@ -30,23 +30,30 @@
 
   <!-- Structured Data: SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "DimOLED",
-    "operatingSystem": "Windows 10, Windows 11",
-    "applicationCategory": "UtilitiesApplication",
-    "description": "True physical hardware brightness controller for OLED displays mitigating static UI burn-in via WMI and DDC/CI protocols.",
-    "url": "https://rmno21.github.io/projects/dimoled.html",
-    "downloadUrl": "https://github.com/RMNO21/DimOLED",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "PowerShell"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "DimOLED",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "True physical hardware brightness controller for OLED displays mitigating static UI burn-in via WMI and DDC/CI protocols.",
+  "url": "https://rmno21.github.io/projects/dimoled.html",
+  "downloadUrl": "https://github.com/RMNO21/DimOLED",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "PowerShell",
+  "codeRepository": "https://github.com/RMNO21/DimOLED",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->
@@ -84,6 +91,8 @@
     </header>
 
     
+        <main class="container">
+<article class="project-article">
         <!-- Visual Media Exhibit -->
         <figure class="media-container">
           <img src="../assets/images/projects/dimoled-wmi-architecture.png" alt="DimOLED Hardware-Level OLED Burn-In Protection Architecture by Raman Tondro" title="DimOLED Hardware-Level OLED Burn-In Protection Architecture by Raman Tondro" class="media-image" loading="lazy">
@@ -91,8 +100,7 @@
             Hardware Interface Model: Physical monitor panel luminance regulation via Windows WMI & DDC/CI registers, eliminating DWM overlay compositing overhead.
           </figcaption>
         </figure>
-<main class="container">
-<article class="project-article">
+
         <header class="project-hero">
           <div class="project-category-badge">Hardware Interfaces &middot; Windows Internals &middot; WMI</div>
           <h1 class="project-title">DimOLED: Hardware-Level Burn-In Protection Utility</h1>

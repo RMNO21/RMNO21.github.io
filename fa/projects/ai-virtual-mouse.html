@@ -30,23 +30,30 @@
 
   <!-- Structured Data: SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "AI-Virtual-Mouse",
-    "operatingSystem": "Windows 10, Windows 11",
-    "applicationCategory": "UtilitiesApplication",
-    "description": "High-precision computer vision virtual mouse translating 21 3D hand landmarks into smoothed Win32 cursor movements and multi-button click gestures.",
-    "url": "https://rmno21.github.io/projects/ai-virtual-mouse.html",
-    "downloadUrl": "https://github.com/RMNO21/AI-Virtual-Mouse",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Python"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "AI-Virtual-Mouse",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "High-precision computer vision virtual mouse translating 21 3D hand landmarks into smoothed Win32 cursor movements and multi-button click gestures.",
+  "url": "https://rmno21.github.io/projects/ai-virtual-mouse.html",
+  "downloadUrl": "https://github.com/RMNO21/AI-Virtual-Mouse",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Python",
+  "codeRepository": "https://github.com/RMNO21/AI-Virtual-Mouse",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->

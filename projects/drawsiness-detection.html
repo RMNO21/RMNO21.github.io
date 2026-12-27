@@ -6,7 +6,7 @@
   <title>Driver Drowsiness Detection System | Raman Tondro</title>
   
   <meta name="title" content="Driver Drowsiness Detection System | Raman Tondro">
-  <meta name="description" content="Technical dossier of Driver Drowsiness Detection: Real-time driver fatigue monitoring system using 68-point facial landmarks and EAR analysis by Raman Tondro.">
+  <meta name="description" content="Technical dossier of Driver Drowsiness Detection: Real-time multi-modal driver fatigue monitoring system (EAR, MAR, PERCLOS, 3D Head Pose, Low-Light CLAHE) with PySide6 dashboard and headless CLI by Raman Tondro.">
   <meta name="keywords" content="Drowsiness Detection, Computer Vision, MediaPipe, Face Mesh, EAR, Driver Safety, Python, OpenCV, Raman Tondro, RMNO21">
   <meta name="author" content="Raman Tondro">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -19,34 +19,41 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://rmno21.github.io/projects/drawsiness-detection.html">
   <meta property="og:title" content="Driver Drowsiness Detection System | Raman Tondro">
-  <meta property="og:description" content="Technical dossier of Driver Drowsiness Detection: Real-time driver fatigue monitoring system using 68-point facial landmarks and EAR analysis by Raman Tondro.">
+  <meta property="og:description" content="Technical dossier of Driver Drowsiness Detection: Real-time multi-modal driver fatigue monitoring system (EAR, MAR, PERCLOS, 3D Head Pose, Low-Light CLAHE) with PySide6 dashboard and headless CLI by Raman Tondro.">
   <meta property="og:image" content="https://rmno21.github.io/assets/images/projects/drawsiness-detection-ear-hud.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Driver Drowsiness Detection System | Raman Tondro">
-  <meta name="twitter:description" content="Technical dossier of Driver Drowsiness Detection: Real-time driver fatigue monitoring system using 68-point facial landmarks and EAR analysis by Raman Tondro.">
+  <meta name="twitter:description" content="Technical dossier of Driver Drowsiness Detection: Real-time multi-modal driver fatigue monitoring system (EAR, MAR, PERCLOS, 3D Head Pose, Low-Light CLAHE) with PySide6 dashboard and headless CLI by Raman Tondro.">
   <meta name="twitter:image" content="https://rmno21.github.io/assets/images/projects/drawsiness-detection-ear-hud.png">
 
   <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/158779818?v=4">
 
   <!-- Structured Data: SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Driver Drowsiness Detection System",
-    "operatingSystem": "Linux, Windows, Embedded Edge Linux",
-    "applicationCategory": "SafetyApplication",
-    "description": "Real-time edge computer vision pipeline detecting operator fatigue, microsleeps, and yawning via MediaPipe facial landmark geometry.",
-    "url": "https://rmno21.github.io/projects/drawsiness-detection.html",
-    "downloadUrl": "https://github.com/RMNO21/drawsiness-detection",
-    "author": {
-      "@type": "Person",
-      "name": "Raman Tondro",
-      "alternateName": "رامان تندرو",
-      "url": "https://rmno21.github.io/"
-    },
-    "programmingLanguage": "Python"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+  ],
+  "name": "Driver Drowsiness Detection System",
+  "operatingSystem": "Linux, Windows, Embedded Edge Linux",
+  "applicationCategory": "SafetyApplication",
+  "description": "Real-time edge computer vision pipeline detecting operator fatigue, microsleeps, and yawning via MediaPipe facial landmark geometry.",
+  "url": "https://rmno21.github.io/projects/drawsiness-detection.html",
+  "downloadUrl": "https://github.com/RMNO21/drawsiness-detection",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rmno21.github.io/#person",
+    "name": "Raman Tondro",
+    "url": "https://rmno21.github.io/"
+  },
+  "programmingLanguage": "Python",
+  "codeRepository": "https://github.com/RMNO21/drawsiness-detection",
+  "isPartOf": {
+    "@id": "https://rmno21.github.io/#website"
   }
+}
   </script>
 
   <!-- Typography -->
@@ -84,6 +91,8 @@
     </header>
 
     
+        <main class="container">
+<article class="project-article">
         <!-- Visual Media Exhibit -->
         <figure class="media-container">
           <img src="../assets/images/projects/drawsiness-detection-ear-hud.png" alt="Driver Drowsiness Detection EAR Metric & Vision Pipeline by Raman Tondro" title="Driver Drowsiness Detection EAR Metric & Vision Pipeline by Raman Tondro" class="media-image" loading="lazy">
@@ -91,8 +100,7 @@
             Computer Vision Architecture: Soukupová & Čech Eye Aspect Ratio (EAR) metric, consecutive frame hysteresis, and tiered automotive alarm escalation.
           </figcaption>
         </figure>
-<main class="container">
-<article class="project-article">
+
         <header class="project-hero">
           <div class="project-category-badge">Edge AI &middot; Computer Vision &middot; Automotive Safety</div>
           <h1 class="project-title">Driver Drowsiness &amp; Fatigue Vision Pipeline</h1>

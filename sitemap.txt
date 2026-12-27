@@ -18,3 +18,5 @@ https://rmno21.github.io/projects/drawsiness-detection.html
 https://rmno21.github.io/fa/projects/drawsiness-detection.html
 https://rmno21.github.io/projects/sess-shirazu-autologin.html
 https://rmno21.github.io/fa/projects/sess-shirazu-autologin.html
+https://rmno21.github.io/projects/gas-relay-kit.html
+https://rmno21.github.io/fa/projects/gas-relay-kit.html
